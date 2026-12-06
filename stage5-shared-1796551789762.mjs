@@ -1,1 +1,1 @@
-export const features = ['feature-a', 'body', 'later-old'];
+export const features = ['feature-a', 'body', 'later-b'];
