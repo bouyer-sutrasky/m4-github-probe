@@ -1,0 +1,19 @@
+name: rollback-check
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  rollback-check:
+    name: rollback-check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail when the branch asks for a failing check
+        run: |
+          if [ -f .ci/fail ]; then
+            echo "intentional failure for the rollback CI scenario"
+            exit 1
+          fi
+          echo "rollback-check passed"
