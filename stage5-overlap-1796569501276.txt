@@ -1,4 +1,3 @@
 line-1
-value-from-E
 line-from-F
 line-3
